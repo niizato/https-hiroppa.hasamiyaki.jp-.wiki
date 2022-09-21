@@ -2,7 +2,7 @@
 開発と納品にあたって必要な情報などをここに書いていきます（桑原より）
 ```
 ## 管理画面ログイン
-https://dev-hiroppa.hasamiyaki.jp/wp/login_17184
+https://dev-hiroppa.hasamiyaki.jp/wp/wp-login.php
 
 ```
 権限：管理者
