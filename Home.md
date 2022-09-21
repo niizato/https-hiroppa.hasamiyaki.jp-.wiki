@@ -18,3 +18,7 @@ PASS：　FqsnUXDVZg)ed#EzA!Mcp%D5
 ```
 ログイン情報： maruhiro.syaretow@gmail.com　／　maruhirohiromaru0411　
 ```
+
+## MAPページ更新方法
+### パークマップ
+### 植物マップ
