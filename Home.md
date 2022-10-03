@@ -2,7 +2,7 @@
 開発と納品にあたって必要な情報などをここに書いていきます（桑原より）
 ```
 ## 管理画面ログイン（本番環境）
-https://hiroppa.hasamiyaki.jp/wp/wp-admin/　
+https://hiroppa.hasamiyaki.jp/wp/login_17184
 
 ※開発環境はこちら：　https://dev-hiroppa.hasamiyaki.jp/wp/wp-login.php
 
